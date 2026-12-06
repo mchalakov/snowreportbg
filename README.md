@@ -1,22 +1,13 @@
-# snowreportbg
-Sample structure of snowreportbg.com.
-Project created and managed with CouchCMS as content management system.
+# Snow ReportBG
 
+UI rebuild of the bilingual Bulgarian ski resort guide. The original logo, Rubik typography, colors and interface style are part of the design brief.
 
-1. Structure:
-- bg - language folder
--- index.html - home page
--- bansko - resort folder
---- index.html - resort page
+## Start a preview
 
-- panel - css, js ,icons
+Use Node.js 22 or newer and run `npm start`. Open port 3000 in your cloud workspace. The initial preview is the original brand guide. The first implementation milestone is a side-by-side comparison of the homepage and Bansko resort screen on phone and desktop.
 
-- api - contains scraper and cache for live data and web cams
+## Mobile development
 
+Select this repository in a Codex Cloud environment. Start the task on web or mobile and commit accepted work to a branch. A GitHub Codespace can also serve the preview through a private forwarded port.
 
-2. Demo:
-https://snowreportbg.com/bg/ - Bulgarian
-https://snowreportbg.com/en/ - English
-
-Web App in Google Play Store
-https://play.google.com/store/apps/details?id=com.snowreportbg.mobile
+The legacy demo is preserved in the previous commit. Production exports and credentials are managed separately.
